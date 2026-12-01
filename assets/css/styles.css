@@ -959,6 +959,13 @@ a {
   text-decoration-color: currentColor;
 }
 
+.project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-md);
+  margin-top: auto;
+}
+
 .project__link .icon {
   transition: transform var(--dur-fast) var(--ease-out);
 }
