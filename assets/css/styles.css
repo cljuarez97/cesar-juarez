@@ -852,67 +852,16 @@ a {
 
 /* ==========================================================================
    Projects
+   Bichitech is the hub; the clinic websites hang from it as tickets that
+   name where each booking lands. Ticket notches echo the hero pass.
    ========================================================================== */
 .projects {
+  --notch: 9px;
   display: grid;
-  gap: var(--space-lg);
+  gap: var(--space-3xl);
 }
 
-.project {
-  display: grid;
-  min-width: 0;
-  background: var(--surface);
-  border: 1px solid var(--line-soft);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  transition: border-color var(--dur-base) var(--ease-out);
-}
-
-.project:hover {
-  border-color: var(--line);
-}
-
-.project__media {
-  display: block;
-  position: relative;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  background: var(--ink-900);
-  border-bottom: 1px solid var(--line-soft);
-}
-
-.project__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 700ms var(--ease-out);
-}
-
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .project:hover .project__media img {
-    transform: scale(1.025);
-  }
-}
-
-.project__media--art {
-  display: grid;
-  place-items: center;
-  padding: var(--space-sm);
-  background:
-    radial-gradient(ellipse at 30% 20%, oklch(0.83 0.145 78 / 0.08), transparent 60%),
-    var(--ink-900);
-}
-
-.project__body {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-sm);
-  padding: var(--space-md) var(--space-md) var(--space-lg);
-  min-width: 0;
-}
-
+/* Shared text pieces */
 .project__meta {
   display: flex;
   flex-wrap: wrap;
@@ -920,6 +869,7 @@ a {
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.9rem;
+  line-height: 1.3;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--accent);
@@ -929,57 +879,15 @@ a {
   color: var(--text-faint);
 }
 
-.project__title {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: var(--text-xl);
-  line-height: 1;
-  text-transform: uppercase;
-  letter-spacing: 0.01em;
-}
-
 .project__text {
   max-width: 62ch;
   color: var(--text-muted);
-}
-
-.project__link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2xs);
-  min-height: 44px;
-  margin-top: auto;
-  font-weight: 600;
-  color: var(--accent-strong);
-  text-decoration: underline;
-  text-decoration-color: oklch(0.83 0.145 78 / 0.4);
-}
-
-.project__link:hover {
-  text-decoration-color: currentColor;
-}
-
-.project__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-md);
-  margin-top: auto;
-}
-
-.project__link .icon {
-  transition: transform var(--dur-fast) var(--ease-out);
-}
-
-.project__link:hover .icon {
-  transform: translate(2px, -2px);
 }
 
 .project__private {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2xs);
-  margin-top: auto;
-  padding-top: var(--space-2xs);
   font-size: var(--text-sm);
   font-weight: 500;
   color: var(--text-muted);
@@ -989,9 +897,374 @@ a {
   color: var(--accent);
 }
 
-/* Featured project */
-.project--feature .project__title {
+.route-code {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+/* --- Flagship: Bichitech ------------------------------------------------- */
+.flagship {
+  display: grid;
+  grid-template-areas:
+    "media"
+    "body"
+    "hub";
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 40px 80px -48px oklch(0.05 0.03 258 / 0.95);
+}
+
+.flagship__media {
+  grid-area: media;
+  display: grid;
+  place-items: center;
+  padding: var(--space-sm);
+  border-bottom: 1px solid var(--line-soft);
+  background:
+    radial-gradient(ellipse at 30% 20%, oklch(0.83 0.145 78 / 0.09), transparent 60%),
+    var(--ink-900);
+}
+
+.flagship__body {
+  grid-area: body;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  min-width: 0;
+  padding: var(--space-md) var(--space-md) var(--space-lg);
+  /* Bottom notches of the perforation */
+  background:
+    radial-gradient(circle at 0 100%, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px)),
+    radial-gradient(circle at 100% 100%, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px));
+}
+
+.flagship__title {
+  font-family: var(--font-display);
+  font-weight: 800;
   font-size: var(--text-2xl);
+  line-height: 0.92;
+  text-transform: uppercase;
+  letter-spacing: 0.005em;
+}
+
+.flagship__hub {
+  grid-area: hub;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs) var(--space-lg);
+  padding: var(--space-sm) var(--space-md);
+  border-top: 1px dashed var(--line);
+  background:
+    radial-gradient(circle at 0 0, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px)),
+    radial-gradient(circle at 100% 0, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px)),
+    var(--surface-raised);
+}
+
+.flagship__hub-label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.flagship__hub-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+}
+
+.flagship__hub-list li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2xs);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+/* --- Families of tickets ------------------------------------------------- */
+.family {
+  position: relative;
+  display: grid;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+/* Dashed route that drops from the Bichitech hub into the clinic tickets */
+.family:not(.family--lab)::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: calc(var(--space-md) + 0.5rem);
+  width: 1px;
+  height: var(--space-3xl);
+  background: repeating-linear-gradient(to bottom, var(--accent) 0 4px, transparent 4px 9px);
+  opacity: 0.6;
+}
+
+.family__head {
+  position: relative;
+  display: grid;
+  gap: var(--space-3xs);
+  padding-inline-start: calc(var(--space-md) + 1.75rem);
+}
+
+.family:not(.family--lab) .family__head::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--space-md) + 0.5rem - 5px);
+  top: 0.55em;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: var(--bg);
+}
+
+.family--lab .family__head {
+  padding-inline-start: 0;
+}
+
+.family__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-xl);
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.family__intro {
+  max-width: 48ch;
+  color: var(--text-muted);
+}
+
+.family__list {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+/* --- Ticket card --------------------------------------------------------- */
+.ticket {
+  display: flex;
+  min-width: 0;
+}
+
+.ticket > article {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition:
+    border-color var(--dur-base) var(--ease-out),
+    transform 120ms var(--ease-out);
+}
+
+/* The capture sits in a lit bay and bleeds off its lower edge */
+.ticket__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  padding: var(--space-sm) var(--space-sm) 0;
+  border-bottom: 1px solid var(--line-soft);
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 0%, oklch(0.83 0.145 78 / 0.1), transparent 70%),
+    var(--ink-900);
+}
+
+.ticket__screen {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--ink-850);
+  box-shadow: 0 24px 40px -20px oklch(0.05 0.03 258 / 0.9);
+  transform:
+    perspective(1100px)
+    translateY(var(--lift, 0px))
+    rotateX(var(--tilt-x, 0deg))
+    rotateY(var(--tilt-y, 0deg));
+  transform-origin: 50% 100%;
+  transition: transform 520ms var(--ease-out-expo);
+}
+
+.ticket__screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 700ms var(--ease-out-expo);
+}
+
+.ticket__media--art {
+  display: grid;
+  place-items: center;
+  padding: var(--space-sm);
+}
+
+.ticket__media--art .art {
+  max-height: 100%;
+}
+
+.ticket__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  min-width: 0;
+  padding: var(--space-md) var(--space-md) var(--space-lg);
+  background:
+    radial-gradient(circle at 0 100%, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px)),
+    radial-gradient(circle at 100% 100%, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px));
+}
+
+.ticket__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-xl);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+}
+
+.ticket__body .chips {
+  margin-top: var(--space-3xs);
+}
+
+.ticket__stub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2xs) var(--space-sm);
+  min-height: 3.75rem;
+  padding: var(--space-2xs) var(--space-md);
+  border-top: 1px dashed var(--line);
+  background:
+    radial-gradient(circle at 0 0, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px)),
+    radial-gradient(circle at 100% 0, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px)),
+    var(--surface-raised);
+}
+
+.ticket__route {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2xs);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.ticket--outside .route-code {
+  color: var(--sky);
+}
+
+.ticket__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3xs);
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-decoration-color: oklch(0.83 0.145 78 / 0.4);
+  transition: text-decoration-color var(--dur-fast) var(--ease-out);
+}
+
+/* One link per card, stretched over the whole ticket */
+.ticket__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.ticket__link .icon {
+  transition: transform var(--dur-base) var(--ease-out-expo);
+}
+
+/* A second link sits above the stretched one so both stay clickable */
+.ticket__link--secondary {
+  position: relative;
+  z-index: 2;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.ticket__link--secondary::after {
+  content: none;
+}
+
+.ticket__link--secondary:hover {
+  color: var(--text);
+}
+
+@supports selector(:has(a)) {
+  .ticket__link:focus-visible {
+    outline: none;
+  }
+
+  .ticket > article:has(.ticket__link:focus-visible) {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-color: var(--accent);
+  }
+}
+
+/* Interaction: the whole ticket answers, the capture lifts and leans */
+.ticket:not(.ticket--private) > article:hover,
+.ticket:not(.ticket--private) > article:focus-within {
+  border-color: var(--line);
+}
+
+.ticket:not(.ticket--private) > article:hover .ticket__link,
+.ticket__link:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+.ticket:not(.ticket--private) > article:active {
+  transform: scale(0.99);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ticket:not(.ticket--private) > article:hover .ticket__screen,
+  .ticket:not(.ticket--private) > article:focus-within .ticket__screen {
+    --lift: -10px;
+  }
+
+  .ticket:not(.ticket--private) > article:hover .ticket__screen img,
+  .ticket:not(.ticket--private) > article:focus-within .ticket__screen img {
+    transform: scale(1.035);
+  }
+
+  .ticket:not(.ticket--private) > article:hover .ticket__link .icon,
+  .ticket__link:focus-visible .icon {
+    transform: translate(3px, -3px);
+  }
+}
+
+/* Private work reads as a closed ticket: no hover promise */
+.ticket--private .ticket__stub {
+  justify-content: flex-start;
 }
 
 /* SVG illustrations */
@@ -1444,29 +1717,13 @@ a {
 }
 
 @media (min-width: 768px) {
-  .projects {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
+  .family__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-xl) var(--space-lg);
   }
 
-  .project--feature,
-  .project--split {
-    grid-column: 1 / -1;
-  }
-
-  .project--half {
-    grid-column: span 6;
-  }
-
-  .project--wide {
-    grid-column: span 7;
-  }
-
-  .project--narrow {
-    grid-column: span 5;
-  }
-
-  .project {
-    grid-template-rows: auto 1fr;
+  .ticket__media {
+    padding: var(--space-md) var(--space-md) 0;
   }
 
   .timeline__item {
@@ -1502,34 +1759,43 @@ a {
 }
 
 @media (min-width: 1024px) {
-  .project--feature,
-  .project--split {
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-    grid-template-rows: none;
+  .flagship {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    grid-template-areas:
+      "media body"
+      "hub hub";
   }
 
-  .project--feature .project__media,
-  .project--split .project__media {
-    aspect-ratio: auto;
-    min-height: 100%;
+  .flagship__media {
+    padding: var(--space-lg);
     border-bottom: 0;
     border-right: 1px solid var(--line-soft);
+    background:
+      radial-gradient(circle at 0 100%, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px)),
+      radial-gradient(ellipse at 30% 20%, oklch(0.83 0.145 78 / 0.09), transparent 60%),
+      var(--ink-900);
   }
 
-  .project--split {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
-  }
-
-  .project--split .project__media {
-    order: 2;
-    border-right: 0;
-    border-left: 1px solid var(--line-soft);
-  }
-
-  .project--feature .project__body,
-  .project--split .project__body {
+  .flagship__body {
     justify-content: center;
     padding: var(--space-xl);
+    background: radial-gradient(circle at 100% 100%, var(--bg) var(--notch), transparent calc(var(--notch) + 0.5px));
+  }
+
+  .flagship__hub {
+    padding-inline: var(--space-xl);
+  }
+
+  .family:not(.family--lab)::before {
+    left: calc(var(--space-xl) + 0.5rem);
+  }
+
+  .family:not(.family--lab) .family__head {
+    padding-inline-start: calc(var(--space-xl) + 1.75rem);
+  }
+
+  .family:not(.family--lab) .family__head::before {
+    left: calc(var(--space-xl) + 0.5rem - 5px);
   }
 
   .about {
@@ -1552,7 +1818,10 @@ a {
   .sky,
   .site-nav,
   .btn,
-  .project__media img {
+  .ticket > article,
+  .ticket__screen,
+  .ticket__screen img,
+  .ticket__link .icon {
     transition: none;
   }
 }

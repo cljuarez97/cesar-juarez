@@ -162,13 +162,13 @@
         <header class="section__head" data-reveal>
           <p class="section__index" aria-hidden="true">02</p>
           <h2 class="section__title" id="proyectos-title">Proyectos</h2>
-          <p class="section__intro">Productos que diseñé y construí: una plataforma para clínicas, los sitios que se conectan con ella y dos aplicaciones en curso.</p>
+          <p class="section__intro">Productos que diseñé y construí: una plataforma para clínicas, las webs de cuatro clínicas y otras aplicaciones, como Atril para aprender a leer música.</p>
         </header>
 
         <div class="projects">
-          <!-- Bichitech -->
-          <article class="project project--feature" aria-labelledby="p-bichitech" data-reveal>
-            <div class="project__media project__media--art">
+          <!-- Bichitech: the hub -->
+          <article class="flagship" aria-labelledby="p-bichitech" data-reveal>
+            <div class="flagship__media">
               <svg class="art art--bichitech" viewBox="0 0 640 400" aria-hidden="true" focusable="false">
                 <defs>
                   <pattern id="bt-grid" width="20" height="20" patternUnits="userSpaceOnUse">
@@ -230,11 +230,11 @@
                 </g>
               </svg>
             </div>
-            <div class="project__body">
-              <p class="project__meta"><span>SaaS multi-clínica</span><span>Proyecto principal</span></p>
-              <h3 class="project__title" id="p-bichitech">Bichitech</h3>
+            <div class="flagship__body">
+              <p class="project__meta"><span>Proyecto principal</span><span>SaaS multi-clínica</span></p>
+              <h3 class="flagship__title" id="p-bichitech">Bichitech</h3>
               <p class="project__text">
-                Plataforma por suscripción para clínicas de medicina estética, odontología y ginecología. Agenda y reservas en línea,
+                Plataforma por suscripción para clínicas de medicina estética, odontología, ginecología y medicina general. Agenda y reservas en línea,
                 expediente clínico cifrado, odontograma y periodontograma, inventario con caducidades, punto de venta y caja,
                 facturación electrónica FEL para Guatemala, avisos y sincronización con Google Calendar.
               </p>
@@ -249,140 +249,218 @@
                 Proyecto privado · demo bajo solicitud
               </p>
             </div>
-          </article>
-
-          <!-- Alaria -->
-          <article class="project project--half" aria-labelledby="p-alaria" data-reveal>
-            <a class="project__media" href="https://cljuarez97.github.io/alaria-landing/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/alaria-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-            </a>
-            <div class="project__body">
-              <p class="project__meta"><span>Sitio web · PWA</span></p>
-              <h3 class="project__title" id="p-alaria">Alaria Clínica Estética</h3>
-              <p class="project__text">Sitio con experiencia tipo app que se instala como PWA. Las reservas llegan directo a Bichitech.</p>
-              <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
-              <a class="project__link" href="https://cljuarez97.github.io/alaria-landing/" target="_blank" rel="noopener">
-                Ver sitio<span class="sr-only"> de Alaria Clínica Estética (se abre en una pestaña nueva)</span>
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
+            <div class="flagship__hub">
+              <p class="flagship__hub-label">Recibe reservas de</p>
+              <ul class="flagship__hub-list">
+                <li><span class="route-code" aria-hidden="true">ALA</span> Alaria</li>
+                <li><span class="route-code" aria-hidden="true">AND</span> Dra. Andrea</li>
+                <li><span class="route-code" aria-hidden="true">MED</span> MEDICORE</li>
+              </ul>
             </div>
           </article>
 
-          <!-- Dra. Andrea -->
-          <article class="project project--half" aria-labelledby="p-andrea" data-reveal>
-            <a class="project__media" href="https://cljuarez97.github.io/dra-andrea-landing/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/dra-andrea-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-            </a>
-            <div class="project__body">
-              <p class="project__meta"><span>Sitio web · PWA</span></p>
-              <h3 class="project__title" id="p-andrea">Clínica Ginecológica Dra. Andrea</h3>
-              <p class="project__text">Sitio de ginecología y obstetricia, instalable como PWA y con reservas conectadas a Bichitech.</p>
-              <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
-              <a class="project__link" href="https://cljuarez97.github.io/dra-andrea-landing/" target="_blank" rel="noopener">
-                Ver sitio<span class="sr-only"> de la Clínica Ginecológica Dra. Andrea (se abre en una pestaña nueva)</span>
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </article>
+          <!-- Clinic websites -->
+          <section class="family" aria-labelledby="family-title">
+            <header class="family__head" data-reveal>
+              <h3 class="family__title" id="family-title">Webs de clínicas</h3>
+              <p class="family__intro">Tres reservan directo en Bichitech; la de Dental Kaizen arma la cita por WhatsApp.</p>
+            </header>
 
-          <!-- Dental Kaizen -->
-          <article class="project project--wide" aria-labelledby="p-kaizen" data-reveal>
-            <a class="project__media" href="https://cljuarez97.github.io/dental-kaizen-landing/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/dental-kaizen-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-            </a>
-            <div class="project__body">
-              <p class="project__meta"><span>Landing</span></p>
-              <h3 class="project__title" id="p-kaizen">Dental Kaizen</h3>
-              <p class="project__text">Landing de clínica dental. La solicitud de cita arma un mensaje de WhatsApp sin guardar datos, y la página usa una política de seguridad de contenido (CSP) estricta.</p>
-              <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>CSS</li></ul>
-              <a class="project__link" href="https://cljuarez97.github.io/dental-kaizen-landing/" target="_blank" rel="noopener">
-                Ver sitio<span class="sr-only"> de Dental Kaizen (se abre en una pestaña nueva)</span>
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </article>
+            <ul class="family__list">
+              <li class="ticket" data-reveal>
+                <article aria-labelledby="p-alaria">
+                  <div class="ticket__media">
+                    <div class="ticket__screen" data-tilt>
+                      <img src="assets/img/alaria-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
+                    </div>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="project__meta"><span>Estética</span><span>Sitio web · PWA</span></p>
+                    <h4 class="ticket__title" id="p-alaria">Alaria Clínica Estética</h4>
+                    <p class="project__text">Sitio con experiencia tipo app que se instala como PWA. Las reservas llegan directo a Bichitech.</p>
+                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
+                  </div>
+                  <div class="ticket__stub">
+                    <p class="ticket__route"><span class="route-code" aria-hidden="true">ALA</span> Reservas en Bichitech</p>
+                    <a class="ticket__link" href="https://cljuarez97.github.io/alaria-landing/" target="_blank" rel="noopener">
+                      Ver sitio<span class="sr-only"> de Alaria Clínica Estética (se abre en una pestaña nueva)</span>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                    </a>
+                  </div>
+                </article>
+              </li>
 
-          <!-- Fabian GYM -->
-          <article class="project project--narrow" aria-labelledby="p-gym" data-reveal>
-            <div class="project__media project__media--art">
-              <svg class="art art--gym" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
-                <text x="28" y="44" class="art__label">Medidas · 12 semanas</text>
-                <g class="art__axis">
-                  <path d="M28 236h424"/>
-                  <path d="M28 188h424M28 140h424M28 92h424" stroke-dasharray="2 6"/>
-                </g>
-                <path class="art__line art__line--soft" d="M28 120 C 90 128, 140 150, 196 158 S 320 182, 452 196"/>
-                <path class="art__line" d="M28 212 C 80 206, 130 190, 190 176 S 320 132, 452 104"/>
-                <g class="art__dots">
-                  <circle cx="28" cy="212" r="4"/><circle cx="190" cy="176" r="4"/><circle cx="330" cy="132" r="4"/><circle cx="452" cy="104" r="5" class="art__dot--hi"/>
-                </g>
-                <g class="art__barbell" transform="translate(326 252)">
-                  <rect x="0" y="-4" width="126" height="8" rx="4"/>
-                  <rect x="12" y="-18" width="12" height="36" rx="3"/>
-                  <rect x="28" y="-13" width="9" height="26" rx="3"/>
-                  <rect x="102" y="-18" width="12" height="36" rx="3"/>
-                  <rect x="89" y="-13" width="9" height="26" rx="3"/>
-                </g>
-                <text x="28" y="268" class="art__meta">Rutina · Dieta · Progreso</text>
-              </svg>
-            </div>
-            <div class="project__body">
-              <p class="project__meta"><span>App de entrenamiento</span></p>
-              <h3 class="project__title" id="p-gym">Fabian GYM</h3>
-              <p class="project__text">Rutinas con video, dietas y medidas corporales con historial y gráficas. Cada alumno tiene su suscripción.</p>
-              <ul class="chips" aria-label="Tecnologías"><li>Laravel</li><li>Livewire</li><li>Filament</li><li>PostgreSQL</li></ul>
-              <p class="project__private">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-                Privado · en desarrollo
-              </p>
-            </div>
-          </article>
+              <li class="ticket" data-reveal>
+                <article aria-labelledby="p-medicore">
+                  <div class="ticket__media">
+                    <div class="ticket__screen" data-tilt>
+                      <img src="assets/img/medicore-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
+                    </div>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="project__meta"><span>Medicina general</span><span>Sitio web · PWA</span></p>
+                    <h4 class="ticket__title" id="p-medicore">MEDICORE · Dr. Roger Cahuec</h4>
+                    <p class="project__text">Web de medicina general del Dr. Roger Cahuec en San Cristóbal Verapaz. Las citas se reservan en línea y llegan a Bichitech.</p>
+                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
+                  </div>
+                  <div class="ticket__stub">
+                    <p class="ticket__route"><span class="route-code" aria-hidden="true">MED</span> Reservas en Bichitech</p>
+                    <a class="ticket__link" href="https://cljuarez97.github.io/medicore-landing/" target="_blank" rel="noopener">
+                      Ver sitio<span class="sr-only"> de MEDICORE, del Dr. Roger Cahuec (se abre en una pestaña nueva)</span>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                    </a>
+                  </div>
+                </article>
+              </li>
 
-          <!-- Cubo Cardinal -->
-          <article class="project project--split" aria-labelledby="p-cubo" data-reveal>
-            <div class="project__media">
-              <img src="assets/img/cubo-cardinal.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Tablero de Cubo Cardinal: un cubo 3D con las caras Clientes y Estados de cuenta, junto a la lista de las seis caras del negocio">
-            </div>
-            <div class="project__body">
-              <p class="project__meta"><span>Tablero 3D interactivo</span></p>
-              <h3 class="project__title" id="p-cubo">Cubo Cardinal</h3>
-              <p class="project__text">
-                Las seis caras financieras de una aseguradora en un cubo que se gira: clientes, primas, ventas, siniestros y más.
-                Incluye un asistente de IA para preguntar por los datos, que son ficticios.
-              </p>
-              <ul class="chips" aria-label="Tecnologías"><li>Next.js</li><li>TypeScript</li></ul>
-              <p class="project__private">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-                Privado · demo
-              </p>
-            </div>
-          </article>
+              <li class="ticket" data-reveal>
+                <article aria-labelledby="p-andrea">
+                  <div class="ticket__media">
+                    <div class="ticket__screen" data-tilt>
+                      <img src="assets/img/dra-andrea-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
+                    </div>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="project__meta"><span>Ginecología</span><span>Sitio web · PWA</span></p>
+                    <h4 class="ticket__title" id="p-andrea">Clínica Ginecológica Dra. Andrea</h4>
+                    <p class="project__text">Sitio de ginecología y obstetricia, instalable como PWA y con reservas conectadas a Bichitech.</p>
+                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
+                  </div>
+                  <div class="ticket__stub">
+                    <p class="ticket__route"><span class="route-code" aria-hidden="true">AND</span> Reservas en Bichitech</p>
+                    <a class="ticket__link" href="https://cljuarez97.github.io/dra-andrea-landing/" target="_blank" rel="noopener">
+                      Ver sitio<span class="sr-only"> de la Clínica Ginecológica Dra. Andrea (se abre en una pestaña nueva)</span>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                    </a>
+                  </div>
+                </article>
+              </li>
 
-          <!-- Atril -->
-          <article class="project project--split" aria-labelledby="p-atril" data-reveal>
-            <a class="project__media" href="https://cljuarez97.github.io/atril/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/atril.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-            </a>
-            <div class="project__body">
-              <p class="project__meta"><span>App educativa</span><span>Música</span></p>
-              <h3 class="project__title" id="p-atril">Atril</h3>
-              <p class="project__text">
-                Para aprender a leer música en las siete claves: pentagrama interactivo, piano de 88 teclas, círculo de quintas, lectura e intervalos,
-                21 instrumentos con su transposición y timbre, afinador por micrófono y metrónomo. Cada nota suena en su altura real, con el La4 configurable.
-              </p>
-              <ul class="chips" aria-label="Tecnologías"><li>JavaScript</li><li>SVG</li><li>Web Audio</li><li>Detección de altura</li></ul>
-              <div class="project__links">
-                <a class="project__link" href="https://cljuarez97.github.io/atril/" target="_blank" rel="noopener">
-                  Abrir la app<span class="sr-only"> Atril (se abre en una pestaña nueva)</span>
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-                </a>
-                <a class="project__link" href="https://github.com/cljuarez97/atril" target="_blank" rel="noopener">
-                  Ver código<span class="sr-only"> de Atril en GitHub (se abre en una pestaña nueva)</span>
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
+              <li class="ticket ticket--outside" data-reveal>
+                <article aria-labelledby="p-kaizen">
+                  <div class="ticket__media">
+                    <div class="ticket__screen" data-tilt>
+                      <img src="assets/img/dental-kaizen-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
+                    </div>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="project__meta"><span>Odontología</span><span>Landing</span></p>
+                    <h4 class="ticket__title" id="p-kaizen">Dental Kaizen</h4>
+                    <p class="project__text">Landing de clínica dental. La solicitud de cita arma un mensaje de WhatsApp sin guardar datos, y la página usa una política de seguridad de contenido (CSP) estricta.</p>
+                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>CSS</li></ul>
+                  </div>
+                  <div class="ticket__stub">
+                    <p class="ticket__route"><span class="route-code" aria-hidden="true">KZN</span> Citas por WhatsApp</p>
+                    <a class="ticket__link" href="https://cljuarez97.github.io/dental-kaizen-landing/" target="_blank" rel="noopener">
+                      Ver sitio<span class="sr-only"> de Dental Kaizen (se abre en una pestaña nueva)</span>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                    </a>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Other products -->
+          <section class="family family--lab" aria-labelledby="lab-title">
+            <header class="family__head" data-reveal>
+              <h3 class="family__title" id="lab-title">Otros proyectos</h3>
+            </header>
+
+            <ul class="family__list family__list--lab">
+              <li class="ticket ticket--private" data-reveal>
+                <article aria-labelledby="p-gym">
+                  <div class="ticket__media ticket__media--art">
+                    <svg class="art art--gym" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
+                      <text x="28" y="44" class="art__label">Medidas · 12 semanas</text>
+                      <g class="art__axis">
+                        <path d="M28 236h424"/>
+                        <path d="M28 188h424M28 140h424M28 92h424" stroke-dasharray="2 6"/>
+                      </g>
+                      <path class="art__line art__line--soft" d="M28 120 C 90 128, 140 150, 196 158 S 320 182, 452 196"/>
+                      <path class="art__line" d="M28 212 C 80 206, 130 190, 190 176 S 320 132, 452 104"/>
+                      <g class="art__dots">
+                        <circle cx="28" cy="212" r="4"/><circle cx="190" cy="176" r="4"/><circle cx="330" cy="132" r="4"/><circle cx="452" cy="104" r="5" class="art__dot--hi"/>
+                      </g>
+                      <g class="art__barbell" transform="translate(326 252)">
+                        <rect x="0" y="-4" width="126" height="8" rx="4"/>
+                        <rect x="12" y="-18" width="12" height="36" rx="3"/>
+                        <rect x="28" y="-13" width="9" height="26" rx="3"/>
+                        <rect x="102" y="-18" width="12" height="36" rx="3"/>
+                        <rect x="89" y="-13" width="9" height="26" rx="3"/>
+                      </g>
+                      <text x="28" y="268" class="art__meta">Rutina · Dieta · Progreso</text>
+                    </svg>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="project__meta"><span>App de entrenamiento</span></p>
+                    <h4 class="ticket__title" id="p-gym">Fabian GYM</h4>
+                    <p class="project__text">Rutinas con video, dietas y medidas corporales con historial y gráficas. Cada alumno tiene su suscripción.</p>
+                    <ul class="chips" aria-label="Tecnologías"><li>Laravel</li><li>Livewire</li><li>Filament</li><li>PostgreSQL</li></ul>
+                  </div>
+                  <div class="ticket__stub">
+                    <p class="project__private">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                      Privado · en desarrollo
+                    </p>
+                  </div>
+                </article>
+              </li>
+
+              <li class="ticket ticket--private" data-reveal>
+                <article aria-labelledby="p-cubo">
+                  <div class="ticket__media">
+                    <div class="ticket__screen">
+                      <img src="assets/img/cubo-cardinal.jpg" width="960" height="600" loading="lazy" decoding="async" alt="Tablero de Cubo Cardinal: un cubo 3D con las caras Clientes y Estados de cuenta, junto a la lista de las seis caras del negocio">
+                    </div>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="project__meta"><span>Tablero 3D interactivo</span></p>
+                    <h4 class="ticket__title" id="p-cubo">Cubo Cardinal</h4>
+                    <p class="project__text">
+                      Las seis caras financieras de una aseguradora en un cubo que se gira: clientes, primas, ventas, siniestros y más.
+                      Incluye un asistente de IA para preguntar por los datos, que son ficticios.
+                    </p>
+                    <ul class="chips" aria-label="Tecnologías"><li>Next.js</li><li>TypeScript</li></ul>
+                  </div>
+                  <div class="ticket__stub">
+                    <p class="project__private">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                      Privado · demo
+                    </p>
+                  </div>
+                </article>
+              </li>
+
+              <li class="ticket" data-reveal>
+                <article aria-labelledby="p-atril">
+                  <div class="ticket__media">
+                    <div class="ticket__screen" data-tilt>
+                      <img src="assets/img/atril.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
+                    </div>
+                  </div>
+                  <div class="ticket__body">
+                    <p class="project__meta"><span>App educativa</span><span>Música</span></p>
+                    <h4 class="ticket__title" id="p-atril">Atril</h4>
+                    <p class="project__text">
+                      Para aprender a leer música en las siete claves: pentagrama interactivo, piano de 88 teclas, círculo de quintas, lectura e intervalos,
+                      21 instrumentos con su transposición y timbre, afinador por micrófono y metrónomo. Cada nota suena en su altura real, con el La4 configurable.
+                    </p>
+                    <ul class="chips" aria-label="Tecnologías"><li>JavaScript</li><li>SVG</li><li>Web Audio</li><li>Detección de altura</li></ul>
+                  </div>
+                  <div class="ticket__stub">
+                    <a class="ticket__link ticket__link--secondary" href="https://github.com/cljuarez97/atril" target="_blank" rel="noopener">
+                      Ver código<span class="sr-only"> de Atril en GitHub (se abre en una pestaña nueva)</span>
+                    </a>
+                    <a class="ticket__link" href="https://cljuarez97.github.io/atril/" target="_blank" rel="noopener">
+                      Abrir la app<span class="sr-only"> Atril (se abre en una pestaña nueva)</span>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                    </a>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>

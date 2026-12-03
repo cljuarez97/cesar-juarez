@@ -1,6 +1,7 @@
 /*
- * Portfolio behaviour: mobile nav, active section, scroll reveal and the
- * decorative background (world map + flight arcs, circuit traces, waveform).
+ * Portfolio behaviour: mobile nav, active section, scroll reveal, project
+ * capture tilt and the decorative background (world map + flight arcs,
+ * circuit traces, waveform).
  *
  * Loaded as a classic deferred script on purpose: ES modules are blocked by
  * CORS when the page is opened straight from disk (file://).
@@ -549,6 +550,46 @@ function initBackground() {
 }
 
 /* --------------------------------------------------------------------------
+   Project captures: subtle tilt toward the pointer
+   -------------------------------------------------------------------------- */
+function initTilt() {
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const MAX_DEG = 4;
+
+  document.querySelectorAll('[data-tilt]').forEach((screen) => {
+    const card = screen.closest('article');
+    if (!card) return;
+
+    let frame = 0;
+    let pointer = null;
+
+    const apply = () => {
+      frame = 0;
+      if (!pointer) return;
+      const rect = card.getBoundingClientRect();
+      const x = (pointer.clientX - rect.left) / rect.width - 0.5;
+      const y = (pointer.clientY - rect.top) / rect.height - 0.5;
+      screen.style.setProperty('--tilt-y', `${(x * MAX_DEG * 2).toFixed(2)}deg`);
+      screen.style.setProperty('--tilt-x', `${(-y * MAX_DEG * 2).toFixed(2)}deg`);
+    };
+
+    card.addEventListener('pointermove', (event) => {
+      if (reducedMotionQuery.matches || !finePointer.matches) return;
+      pointer = event;
+      if (!frame) frame = requestAnimationFrame(apply);
+    });
+
+    card.addEventListener('pointerleave', () => {
+      pointer = null;
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+      screen.style.removeProperty('--tilt-x');
+      screen.style.removeProperty('--tilt-y');
+    });
+  });
+}
+
+/* --------------------------------------------------------------------------
    Boot
    -------------------------------------------------------------------------- */
 initNav();
@@ -556,3 +597,4 @@ initActiveSection();
 const background = initBackground();
 initScrollState((heroVisible) => background.setIntense(heroVisible));
 initReveal();
+initTilt();
