@@ -18,6 +18,10 @@ python3 -m http.server 4321
 - `assets/js/main.js`: menú móvil, sección activa, animaciones de entrada y el fondo animado en `<canvas>`. Es un script clásico con `defer` para que funcione también abriendo el archivo desde el disco.
 - `assets/img/`: foto y capturas de los proyectos.
 
+## Caché
+
+GitHub Pages guarda el CSS y el JS 10 minutos en el navegador. Si cambias `styles.css` o `main.js`, sube el `?v=` de sus enlaces en `index.html` (por ejemplo, al hash corto del último commit); si no, quien ya visitó la página verá el HTML nuevo con los estilos viejos.
+
 ## Publicar en GitHub Pages
 
 1. Sube el repositorio a GitHub.
