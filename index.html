@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Schibsted+Grotesk:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=ffa3527">
+  <link rel="stylesheet" href="assets/css/styles.css?v=sites1">
   <script src="assets/js/main.js?v=ffa3527" defer></script>
 
   <script type="application/ld+json">
@@ -162,7 +162,7 @@
         <header class="section__head" data-reveal>
           <p class="section__index" aria-hidden="true">02</p>
           <h2 class="section__title" id="proyectos-title">Proyectos</h2>
-          <p class="section__intro">Productos que diseñé y construí: una plataforma para clínicas, las webs de cuatro clínicas y otras aplicaciones, como Atril para aprender a leer música.</p>
+          <p class="section__intro">Productos que diseñé y construí: Bichitech, una plataforma completa para clínicas con su app móvil, y otras aplicaciones como Atril, Cubo Cardinal y Fabian GYM.</p>
         </header>
 
         <div class="projects">
@@ -236,13 +236,16 @@
               <p class="project__text">
                 Plataforma por suscripción para clínicas de medicina estética, odontología, ginecología y medicina general. Agenda y reservas en línea,
                 expediente clínico cifrado, odontograma y periodontograma, inventario con caducidades, punto de venta y caja,
-                facturación electrónica FEL para Guatemala, avisos y sincronización con Google Calendar.
+                facturación electrónica FEL para Guatemala, avisos por correo y WhatsApp y sincronización con Google Calendar.
+              </p>
+              <p class="project__text">
+                Incluye una app móvil para todas las clínicas que guarda una copia cifrada en el teléfono y sigue funcionando sin conexión.
               </p>
               <p class="project__text">
                 Cada clínica queda aislada de las demás con seguridad por fila en PostgreSQL, y el acceso exige verificación en dos pasos.
               </p>
               <ul class="chips" aria-label="Tecnologías">
-                <li>Laravel</li><li>PHP</li><li>PostgreSQL</li><li>Filament</li><li>Livewire</li>
+                <li>Laravel</li><li>PHP</li><li>PostgreSQL</li><li>Filament</li><li>Livewire</li><li>React Native</li><li>Expo</li>
               </ul>
               <p class="project__private">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
@@ -258,108 +261,6 @@
               </ul>
             </div>
           </article>
-
-          <!-- Clinic websites -->
-          <section class="family" aria-labelledby="family-title">
-            <header class="family__head" data-reveal>
-              <h3 class="family__title" id="family-title">Webs de clínicas</h3>
-              <p class="family__intro">Tres reservan directo en Bichitech; la de Dental Kaizen arma la cita por WhatsApp.</p>
-            </header>
-
-            <ul class="family__list">
-              <li class="ticket" data-reveal>
-                <article aria-labelledby="p-alaria">
-                  <div class="ticket__media">
-                    <div class="ticket__screen" data-tilt>
-                      <img src="assets/img/alaria-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-                    </div>
-                  </div>
-                  <div class="ticket__body">
-                    <p class="project__meta"><span>Estética</span><span>Sitio web · PWA</span></p>
-                    <h4 class="ticket__title" id="p-alaria">Alaria Clínica Estética</h4>
-                    <p class="project__text">Sitio con experiencia tipo app que se instala como PWA. Las reservas llegan directo a Bichitech.</p>
-                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
-                  </div>
-                  <div class="ticket__stub">
-                    <p class="ticket__route"><span class="route-code" aria-hidden="true">ALA</span> Reservas en Bichitech</p>
-                    <a class="ticket__link" href="https://cljuarez97.github.io/alaria-landing/" target="_blank" rel="noopener">
-                      Ver sitio<span class="sr-only"> de Alaria Clínica Estética (se abre en una pestaña nueva)</span>
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-                    </a>
-                  </div>
-                </article>
-              </li>
-
-              <li class="ticket" data-reveal>
-                <article aria-labelledby="p-medicore">
-                  <div class="ticket__media">
-                    <div class="ticket__screen" data-tilt>
-                      <img src="assets/img/medicore-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-                    </div>
-                  </div>
-                  <div class="ticket__body">
-                    <p class="project__meta"><span>Medicina general</span><span>Sitio web · PWA</span></p>
-                    <h4 class="ticket__title" id="p-medicore">MEDICORE · Dr. Roger Cahuec</h4>
-                    <p class="project__text">Web de medicina general del Dr. Roger Cahuec en San Cristóbal Verapaz. Las citas se reservan en línea y llegan a Bichitech.</p>
-                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
-                  </div>
-                  <div class="ticket__stub">
-                    <p class="ticket__route"><span class="route-code" aria-hidden="true">MED</span> Reservas en Bichitech</p>
-                    <a class="ticket__link" href="https://cljuarez97.github.io/medicore-landing/" target="_blank" rel="noopener">
-                      Ver sitio<span class="sr-only"> de MEDICORE, del Dr. Roger Cahuec (se abre en una pestaña nueva)</span>
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-                    </a>
-                  </div>
-                </article>
-              </li>
-
-              <li class="ticket" data-reveal>
-                <article aria-labelledby="p-andrea">
-                  <div class="ticket__media">
-                    <div class="ticket__screen" data-tilt>
-                      <img src="assets/img/dra-andrea-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-                    </div>
-                  </div>
-                  <div class="ticket__body">
-                    <p class="project__meta"><span>Ginecología</span><span>Sitio web · PWA</span></p>
-                    <h4 class="ticket__title" id="p-andrea">Clínica Ginecológica Dra. Andrea</h4>
-                    <p class="project__text">Sitio de ginecología y obstetricia, instalable como PWA y con reservas conectadas a Bichitech.</p>
-                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>Tailwind CSS</li></ul>
-                  </div>
-                  <div class="ticket__stub">
-                    <p class="ticket__route"><span class="route-code" aria-hidden="true">AND</span> Reservas en Bichitech</p>
-                    <a class="ticket__link" href="https://cljuarez97.github.io/dra-andrea-landing/" target="_blank" rel="noopener">
-                      Ver sitio<span class="sr-only"> de la Clínica Ginecológica Dra. Andrea (se abre en una pestaña nueva)</span>
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-                    </a>
-                  </div>
-                </article>
-              </li>
-
-              <li class="ticket ticket--outside" data-reveal>
-                <article aria-labelledby="p-kaizen">
-                  <div class="ticket__media">
-                    <div class="ticket__screen" data-tilt>
-                      <img src="assets/img/dental-kaizen-landing.jpg" width="960" height="600" loading="lazy" decoding="async" alt="">
-                    </div>
-                  </div>
-                  <div class="ticket__body">
-                    <p class="project__meta"><span>Odontología</span><span>Landing</span></p>
-                    <h4 class="ticket__title" id="p-kaizen">Dental Kaizen</h4>
-                    <p class="project__text">Landing de clínica dental. La solicitud de cita arma un mensaje de WhatsApp sin guardar datos, y la página usa una política de seguridad de contenido (CSP) estricta.</p>
-                    <ul class="chips" aria-label="Tecnologías"><li>Astro</li><li>CSS</li></ul>
-                  </div>
-                  <div class="ticket__stub">
-                    <p class="ticket__route"><span class="route-code" aria-hidden="true">KZN</span> Citas por WhatsApp</p>
-                    <a class="ticket__link" href="https://cljuarez97.github.io/dental-kaizen-landing/" target="_blank" rel="noopener">
-                      Ver sitio<span class="sr-only"> de Dental Kaizen (se abre en una pestaña nueva)</span>
-                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-                    </a>
-                  </div>
-                </article>
-              </li>
-            </ul>
-          </section>
 
           <!-- Other products -->
           <section class="family family--lab" aria-labelledby="lab-title">
@@ -458,6 +359,37 @@
                     </a>
                   </div>
                 </article>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Clinic websites: compact list -->
+          <section class="family family--lab family--sites" aria-labelledby="family-title">
+            <header class="family__head" data-reveal>
+              <h3 class="family__title" id="family-title">Webs de clínicas</h3>
+              <p class="family__intro">Las páginas públicas de las clínicas que usan Bichitech. Cada una vive en su propio repositorio.</p>
+            </header>
+
+            <ul class="sites" data-reveal>
+              <li class="sites__item">
+                <span class="route-code" aria-hidden="true">ALA</span>
+                <p class="sites__body"><span class="sites__name">Alaria Clínica Estética</span><span class="sites__meta">Estética · reservas en Bichitech</span></p>
+                <a class="sites__link" href="https://cljuarez97.github.io/alaria-landing/" target="_blank" rel="noopener">Ver sitio<span class="sr-only"> de Alaria Clínica Estética (se abre en una pestaña nueva)</span></a>
+              </li>
+              <li class="sites__item">
+                <span class="route-code" aria-hidden="true">MED</span>
+                <p class="sites__body"><span class="sites__name">MEDICORE · Dr. Roger Cahuec</span><span class="sites__meta">Medicina general · reservas en Bichitech</span></p>
+                <a class="sites__link" href="https://cljuarez97.github.io/medicore/" target="_blank" rel="noopener">Ver sitio<span class="sr-only"> de MEDICORE (se abre en una pestaña nueva)</span></a>
+              </li>
+              <li class="sites__item">
+                <span class="route-code" aria-hidden="true">AND</span>
+                <p class="sites__body"><span class="sites__name">Clínica Ginecológica Dra. Andrea</span><span class="sites__meta">Ginecología · reservas en Bichitech</span></p>
+                <a class="sites__link" href="https://cljuarez97.github.io/dra-andrea/" target="_blank" rel="noopener">Ver sitio<span class="sr-only"> de la Clínica Ginecológica Dra. Andrea (se abre en una pestaña nueva)</span></a>
+              </li>
+              <li class="sites__item">
+                <span class="route-code" aria-hidden="true">KZN</span>
+                <p class="sites__body"><span class="sites__name">Dental Kaizen</span><span class="sites__meta">Odontología · citas por WhatsApp</span></p>
+                <a class="sites__link" href="https://cljuarez97.github.io/dental-kaizen/" target="_blank" rel="noopener">Ver sitio<span class="sr-only"> de Dental Kaizen (se abre en una pestaña nueva)</span></a>
               </li>
             </ul>
           </section>

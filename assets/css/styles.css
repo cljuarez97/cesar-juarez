@@ -1825,3 +1825,70 @@ a {
     transition: none;
   }
 }
+
+/* --- Clinic websites: compact list ---------------------------------------- */
+.sites {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.sites__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.sites__item:hover,
+.sites__item:has(.sites__link:focus-visible) {
+  border-color: var(--line);
+}
+
+.sites__body {
+  display: grid;
+  min-width: 0;
+}
+
+.sites__name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.sites__meta {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.sites__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-decoration-color: oklch(0.83 0.145 78 / 0.4);
+}
+
+/* The whole row opens the site */
+.sites__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.sites__link:hover {
+  text-decoration-color: currentColor;
+}
+
+@media (min-width: 768px) {
+  .sites {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
