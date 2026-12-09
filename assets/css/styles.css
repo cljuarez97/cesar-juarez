@@ -955,6 +955,14 @@ a {
   letter-spacing: 0.005em;
 }
 
+.flagship__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm) var(--space-md);
+  margin-top: var(--space-2xs);
+}
+
 .flagship__hub {
   grid-area: hub;
   display: flex;
